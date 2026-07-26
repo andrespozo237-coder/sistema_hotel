@@ -1,0 +1,202 @@
+/* reservas.css — Estilos del flujo de reservas */
+
+.reservas-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 22px;
+    align-items: start;
+}
+
+.fila-fechas {
+    display: flex;
+    gap: 14px;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+    background: #F9FAFB;
+    padding: 16px;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border);
+}
+
+.fila-fechas div {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 140px;
+}
+
+.fila-fechas label {
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    margin-bottom: 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+}
+
+.fila-fechas input {
+    padding: 10px 12px;
+    background: var(--bg-white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    font-size: 14px;
+    color: var(--text-dark);
+    font-family: inherit;
+    transition: var(--transition);
+}
+
+.fila-fechas input:focus {
+    outline: none;
+    border-color: var(--gold);
+    box-shadow: 0 0 0 3px var(--gold-border);
+}
+
+/* Habitaciones disponibles */
+.lista-habitaciones {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 12px;
+    max-height: 380px;
+    overflow-y: auto;
+    padding-right: 4px;
+}
+
+.tarjeta-habitacion {
+    border: 1px solid var(--border);
+    background: var(--bg-white);
+    border-radius: var(--radius-md);
+    padding: 16px 12px;
+    cursor: pointer;
+    text-align: center;
+    transition: var(--transition);
+}
+
+.tarjeta-habitacion:hover {
+    border-color: var(--gold);
+    box-shadow: var(--shadow-sm);
+    transform: translateY(-2px);
+}
+
+.tarjeta-habitacion.seleccionada {
+    border-color: var(--gold);
+    background: var(--gold-light);
+    box-shadow: 0 0 0 3px var(--gold-border);
+}
+
+.tarjeta-habitacion .numero {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text-dark);
+}
+
+.tarjeta-habitacion .tipo {
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin-top: 3px;
+    font-weight: 500;
+}
+
+.tarjeta-habitacion .precio {
+    font-size: 14px;
+    margin-top: 8px;
+    font-weight: 700;
+    color: var(--gold);
+}
+
+/* Búsqueda de cliente */
+#buscarClienteReserva {
+    width: 100%;
+    padding: 10px 14px;
+    background: var(--bg-white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    font-size: 14px;
+    color: var(--text-dark);
+    font-family: inherit;
+    margin-bottom: 12px;
+    transition: var(--transition);
+}
+
+#buscarClienteReserva:focus {
+    outline: none;
+    border-color: var(--gold);
+    box-shadow: 0 0 0 3px var(--gold-border);
+}
+
+#buscarClienteReserva::placeholder {
+    color: var(--text-muted);
+}
+
+/* Lista de clientes */
+.lista-clientes {
+    max-height: 220px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.item-cliente {
+    padding: 10px 14px;
+    border: 1px solid var(--border);
+    background: var(--bg-white);
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    font-size: 13.5px;
+    color: var(--text-body);
+    transition: var(--transition);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.item-cliente:hover {
+    border-color: var(--gold);
+    background: #FAFAFA;
+}
+
+.item-cliente.seleccionado {
+    border-color: var(--gold);
+    background: var(--gold-light);
+    font-weight: 600;
+}
+
+.item-cliente small {
+    color: var(--text-muted);
+    font-size: 12px;
+    display: block;
+    margin-top: 2px;
+}
+
+/* Resumen de reserva */
+.resumen-reserva {
+    margin-top: 22px;
+    border-top: 1px solid var(--border);
+    padding-top: 18px;
+    font-size: 14px;
+}
+
+.resumen-reserva p {
+    margin: 8px 0;
+    color: var(--text-body);
+    display: flex;
+    justify-content: space-between;
+}
+
+.resumen-reserva strong {
+    color: var(--text-dark);
+}
+
+.resumen-total {
+    font-size: 18px !important;
+    font-weight: 700 !important;
+    color: var(--gold) !important;
+    border-top: 1px dashed var(--border);
+    padding-top: 12px;
+    margin-top: 12px !important;
+}
+
+@media (max-width: 900px) {
+    .reservas-grid { grid-template-columns: 1fr; }
+}

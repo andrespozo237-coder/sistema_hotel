@@ -1,0 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+/* SISTEMA HOTELERO  Punto de entrada principal de estilos */
+
+@import url('base.css');
+@import url('sidebar.css');
+@import url('navbar.css');
+@import url('components.css');
+@import url('forms-modals.css');

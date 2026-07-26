@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: sistema-hotel
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: DB_HOST
+        value: localhost
+      - key: DB_PORT
+        value: 3306
+      - key: DB_NAME
+        value: sistema_hotel
+      - key: DB_USER
+        value: root
+      - key: DB_PASS
+        value: 12345
